@@ -1,0 +1,19 @@
+{
+  "cli": {
+    "order_id": "A-1042",
+    "human_required": true,
+    "phase": "refund_draft",
+    "policy_version": "2026-12-16",
+    "amount_usd": 40,
+    "host": "cli"
+  },
+  "browser": {
+    "order_id": "A-1042",
+    "human_required": true,
+    "phase": "refund_draft",
+    "policy_version": "2026-12-16",
+    "amount_usd": 40,
+    "host": "browser"
+  },
+  "pass": true
+}
